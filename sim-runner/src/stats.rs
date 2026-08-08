@@ -34,7 +34,10 @@ mod tests {
     fn wald_ci95_clamps_to_the_unit_interval() {
         let (lo, hi) = wald_ci95(0, 100);
         assert_eq!(lo, 0.0);
-        assert!(hi < 1e-9, "a zero-win sample must not produce a positive upper bound");
+        assert!(
+            hi < 1e-9,
+            "a zero-win sample must not produce a positive upper bound"
+        );
     }
 
     #[test]

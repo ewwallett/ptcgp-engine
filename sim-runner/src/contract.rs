@@ -91,7 +91,10 @@ mod tests {
         assert!(json.contains("\"schemaVersion\":1"), "got {json}");
         assert!(json.contains("\"winRateA\":0.614"), "got {json}");
         assert!(json.contains("\"onThePlay\":true"), "got {json}");
-        assert!(!json.contains("win_rate_a"), "snake_case leaked into the contract");
+        assert!(
+            !json.contains("win_rate_a"),
+            "snake_case leaked into the contract"
+        );
     }
 
     #[test]
