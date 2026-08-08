@@ -1,3 +1,4 @@
+mod contract;
 mod stats;
 
 fn main() {
